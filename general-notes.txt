@@ -5,3 +5,45 @@ Python puts a strong emphasis on code readability and (similar to Haskell) uses 
 
 Python was created by Guido van Rossum and first released in 1991. The Python Software Foundation manages and directs resources for Python and CPythondevelopment
 development and receives proposals for changes to the language from members of the community via Python Enhancement Proposals or PEPs.
+
+dynamic and strongly typed:
+https://stackoverflow.com/questions/11328920/is-python-strongly-typed
+
+strongly-typed VS weakly-typed (loosely-typed)
+
+snake_case
+SCREAMING_SNAKE_CASE
+
+PEP (python enhancement proposals)
+
+duck typing:
+https://en.wikipedia.org/wiki/Duck_typing
+
+gradual typing:
+https://en.wikipedia.org/wiki/Gradual_typing
+
+typing - support for type hints
+https://docs.python.org/3/library/typing.html
+
+internally everything in Python is an object
+object:
+https://docs.python.org/3/reference/datamodel.html
+
+docstring
+module docstring
+function docstring
+
+magic number (magic constant)
+Guido van Rossum
+
+module = file
+indentations - scope
+
+None object -> nothinng or null
+__name__
+__doc__
+
+The first statement of a function body can optionally be a docstring
+Docstrings can also function as lightweight unit tests
+
+Within a module, the module’s name (as a string) is available as the value of the global variable __name__
